@@ -1,0 +1,13 @@
+package com.example.SpringSecurity;
+
+import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+public class HelloController {
+    @GetMapping("hello")
+    public String hello(HttpServletRequest request) {
+        return "WELCOME!!!!"+request.getSession().getId();
+    }
+
+}
